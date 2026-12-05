@@ -1435,10 +1435,15 @@ body.modal-open {
     color: #38bdf8;
 }
 
-.icon-counting-sort {
-    background: rgba(251, 146, 60, 0.14);
-    border-color: rgba(251, 146, 60, 0.28);
-    color: #fb923c;
+.icon-musicflow {
+    background: rgba(236, 72, 153, 0.14);
+    border-color: rgba(236, 72, 153, 0.3);
+    color: #ec4899;
+}
+
+.status-live {
+    color: #65d69a;
+    background: rgba(101, 214, 154, 0.12);
 }
 
 .icon-nikes-dev {

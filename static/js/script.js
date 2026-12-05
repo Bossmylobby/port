@@ -40,13 +40,13 @@ document.addEventListener("DOMContentLoaded", () => {
             "projects.description": "Некоторые проекты, над которыми я работаю и в которых развиваю свои навыки.",
             "projects.count": "03 ПРОЕКТА",
             "projects.statusProgress": "В разработке",
-            "projects.statusStudy": "Учебный",
+            "projects.statusLive": "Веб-приложение",
 
             "projects.studybot.desc": "Telegram-бот для студентов, который помогает организовывать учебные задания и упрощает работу с домашними заданиями.",
             "projects.studybot.category": "Учебный ассистент",
 
-            "projects.countingSort.desc": "Реализация алгоритма сортировки подсчётом. Проект для изучения алгоритмов, структур данных и языка Rust.",
-            "projects.countingSort.category": "Разработка алгоритмов",
+            "projects.musicflow.desc": "Минималистичная аудиоплатформа на Flask — загружай, слушай и делись музыкой с встроенным плеером и REST API.",
+            "projects.musicflow.category": "Аудиоплатформа",
 
             "projects.nikesDev.desc": "Персональный сайт-портфолио. Создаётся с нуля для демонстрации моих навыков, проектов и развития личного бренда.",
             "projects.nikesDev.category": "Личное портфолио",
@@ -100,13 +100,13 @@ document.addEventListener("DOMContentLoaded", () => {
             "projects.description": "Some of the projects I'm working on to grow and sharpen my development skills.",
             "projects.count": "03 PROJECTS",
             "projects.statusProgress": "In development",
-            "projects.statusStudy": "Educational",
+            "projects.statusLive": "Web App",
 
             "projects.studybot.desc": "A Telegram bot for students that helps organize study tasks and simplifies managing homework.",
             "projects.studybot.category": "Educational Assistant",
 
-            "projects.countingSort.desc": "Implementation of the counting sort algorithm. A project for learning algorithms, data structures, and Rust.",
-            "projects.countingSort.category": "Algorithm Development",
+            "projects.musicflow.desc": "A minimalist Flask audio platform for uploading, streaming, and sharing music with a built-in player and REST API.",
+            "projects.musicflow.category": "Audio Platform",
 
             "projects.nikesDev.desc": "Personal portfolio website. Built from scratch to showcase my skills, projects, and personal brand.",
             "projects.nikesDev.category": "Personal Portfolio",
@@ -158,33 +158,33 @@ document.addEventListener("DOMContentLoaded", () => {
                 ]
             }
         },
-        "counting-sort": {
+        "musicflow": {
             number: "02 / 03",
-            iconClass: "icon-counting-sort",
-            icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V14"/><path d="M9 20V10"/><path d="M14 20V6"/><path d="M19 20V3"/></svg>',
-            title: "Counting Sort",
-            statusClass: "status-study",
-            statusKey: "projects.statusStudy",
-            tags: ["Rust", "Algorithms", "Sorting"],
+            iconClass: "icon-musicflow",
+            icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+            title: "MusicFlow",
+            statusClass: "status-live",
+            statusKey: "projects.statusLive",
+            tags: ["Python", "Flask", "SQLAlchemy", "REST API", "Docker"],
             github: "https://github.com/Bossmylobby",
             ru: {
-                category: "Разработка алгоритмов",
-                description: "Учебный проект, посвящённый реализации алгоритма сортировки подсчётом (Counting Sort) на языке Rust. Основной фокус — понимание линейной сложности O(n + k), работы с памятью и безопасных абстракций Rust.",
+                category: "Аудиоплатформа",
+                description: "MusicFlow — минималистичная веб-платформа для загрузки и прослушивания музыки на Python и Flask. Включает встроенный аудиоплеер, систему аккаунтов, REST API для поиска и статистики, а также защиту от CSRF и rate-limit.",
                 features: [
-                    "Линейная временная сложность O(n + k) для целочисленных данных",
-                    "Практика системы владения (ownership) и заимствования в Rust",
-                    "Обработка краевых случаев: пустые массивы и отрицательные числа",
-                    "Модульные тесты для проверки корректности сортировки"
+                    "Загрузка и стриминг треков (MP3, WAV, OGG до 50 МБ)",
+                    "Встроенный аудиоплеер и статистика прослушиваний",
+                    "Регистрация, вход и личный профиль (Flask-Login)",
+                    "REST API (/api/songs, /api/stats, /api/genres) и защита CSRF / rate-limit"
                 ]
             },
             en: {
-                category: "Algorithm Development",
-                description: "An educational project implementing the Counting Sort algorithm in Rust. The main focus is understanding O(n + k) linear time complexity, memory layout, and Rust's safe abstractions.",
+                category: "Audio Platform",
+                description: "MusicFlow is a minimalist web platform for uploading and streaming music built with Python and Flask. It includes a built-in audio player, user accounts, a REST API for search and stats, plus CSRF protection and rate limiting.",
                 features: [
-                    "Linear O(n + k) time complexity for integer datasets",
-                    "Hands-on practice with Rust ownership and borrowing",
-                    "Edge case handling: empty arrays and negative values",
-                    "Unit tests verifying sorting correctness"
+                    "Track upload and audio streaming (MP3, WAV, OGG up to 50 MB)",
+                    "Built-in audio player and play count statistics",
+                    "User registration, login, and profiles (Flask-Login)",
+                    "REST API (/api/songs, /api/stats, /api/genres) with CSRF & rate limiting"
                 ]
             }
         },
